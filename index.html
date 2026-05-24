@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>我如何使用 Claude — AI峰哥 · Autolab</title>
+<meta name="description" content="企業 AI 培訓顧問 AI峰哥（阿峰老師）每天怎麼用 Claude 工作：課程、客戶、內容、影音、行政到投資，整理成 10 個應用類別。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FFFFFF; --soft:#F5F5F7; --border:#E5E5EA;
+    --text:#1C1C1E; --text2:#636366; --text3:#8E8E93;
+    --brand:#0099BB; --brand-soft:rgba(0,153,187,.07); --brand-line:rgba(0,153,187,.25);
+    --orange:#FF6B35;
+    --font:'Inter','Noto Sans TC',-apple-system,'Segoe UI',sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:var(--font);background:var(--soft);color:var(--text);line-height:1.7;
+       -webkit-font-smoothing:antialiased}
+  .wrap{max-width:1020px;margin:0 auto;padding:48px 24px 64px}
+
+  /* Header */
+  header{margin-bottom:40px}
+  .mark{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:800;
+        letter-spacing:3px;color:var(--brand);text-transform:uppercase}
+  .mark .dot{width:8px;height:8px;border-radius:50%;background:var(--brand)}
+  h1{font-size:clamp(1.75rem,4vw,2.4rem);font-weight:900;letter-spacing:-1px;
+     margin:14px 0 10px;line-height:1.15}
+  .sub{font-size:15px;color:var(--text2);max-width:660px}
+  .motto{display:inline-block;margin-top:18px;padding:6px 16px;border-radius:100px;
+         background:var(--brand-soft);color:var(--brand);font-size:13px;font-weight:600}
+
+  /* Section */
+  section{margin-top:40px}
+  .label{display:flex;align-items:center;gap:10px;font-size:10px;font-weight:800;
+         letter-spacing:3px;color:var(--brand);text-transform:uppercase;margin-bottom:16px}
+  .label .ix{font-variant-numeric:tabular-nums;color:var(--text3)}
+  .pill-main{padding:3px 10px;border-radius:100px;background:var(--orange);color:#fff;
+             font-size:9px;letter-spacing:1px}
+
+  /* Feature (課程) */
+  .feature{background:var(--brand-soft);border:1px solid var(--brand-line);
+           border-radius:16px;padding:24px}
+  .feature .label{margin-bottom:18px}
+
+  /* Cards */
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+  .card{background:var(--bg);border:1px solid var(--border);border-radius:12px;
+        padding:20px;transition:all .2s ease}
+  .card:hover{border-color:var(--brand-line);box-shadow:0 4px 16px rgba(0,0,0,.05)}
+  .card h3{font-size:16px;font-weight:700;letter-spacing:-.3px;margin-bottom:7px}
+  .card p{font-size:13.5px;color:var(--text2);margin-bottom:12px}
+  .case{font-size:12.5px;color:var(--text);background:var(--soft);border-radius:8px;
+        padding:9px 11px;border-left:3px solid var(--orange)}
+  .case.scope{border-left-color:var(--brand)}
+  .case b{font-weight:700;margin-right:6px;color:var(--orange)}
+  .case.scope b{color:var(--brand)}
+
+  /* Habits */
+  .habits{background:var(--bg);border:1px solid var(--border);border-radius:12px;padding:6px 8px}
+  .habits .row{display:flex;gap:12px;align-items:flex-start;padding:11px 14px;
+               border-bottom:1px solid var(--border);font-size:13.5px}
+  .habits .row:last-child{border-bottom:none}
+  .habits .k{flex:0 0 24px;height:24px;border-radius:50%;background:var(--brand-soft);
+             color:var(--brand);font-size:11px;font-weight:800;display:flex;
+             align-items:center;justify-content:center;font-variant-numeric:tabular-nums}
+  .habits .v{color:var(--text2);padding-top:1px}
+  .habits .v b{color:var(--text);font-weight:600}
+
+  /* Footer */
+  footer{margin-top:44px;padding-top:24px;border-top:1px solid var(--border);
+         display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;
+         font-size:13px;color:var(--text3)}
+  footer a{color:var(--brand);text-decoration:none}
+  footer .sep{color:var(--border)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <span class="mark"><span class="dot"></span>AI峰哥 · Autolab</span>
+    <h1>我如何使用 Claude</h1>
+    <p class="sub">企業 AI 培訓的日常工作，從設計課、找客戶、做內容到行政投資，整理成 1 個主力類別 + 9 個應用類別。</p>
+    <span class="motto">你是機長，AI 是機組人員</span>
+  </header>
+
+  <!-- 主力：課程教學 -->
+  <section class="feature">
+    <div class="label"><span class="pill-main">主力</span>課程教學 · Teaching</div>
+    <div class="grid">
+      <div class="card">
+        <h3>課程設計與規劃</h3>
+        <p>依產業、時數、對象排課；每小時 = 教學 + 操作 + 討論。</p>
+        <div class="case"><b>案例</b>製造業客戶多梯次內訓，客戶指定 70% 動手實作。</div>
+      </div>
+      <div class="card">
+        <h3>課程提案與報價</h3>
+        <p>客製提案、成功案例、課程規劃書。</p>
+        <div class="case"><b>案例</b>縣府青創單位兩日 AI 實戰課（初階＋進階）。</div>
+      </div>
+      <div class="card">
+        <h3>課程網站</h3>
+        <p>一頁式提案網站、課後複習網站。</p>
+        <div class="case"><b>案例</b>客戶提案網頁 + 學員複習頁，一鍵部署上線。</div>
+      </div>
+      <div class="card">
+        <h3>簡報與教材</h3>
+        <p>CVI 風格簡報、案例練習素材。</p>
+        <div class="case"><b>案例</b>企業內訓教材，大數字／卡片／矩陣標準化。</div>
+      </div>
+      <div class="card">
+        <h3>上課內容入庫</h3>
+        <p>錄音 → 逐字稿 → 萃取金句、心法、案例。</p>
+        <div class="case"><b>案例</b>上課逐字稿歸檔到知識庫，後續課程自動引用。</div>
+      </div>
+      <div class="card">
+        <h3>課後跟進</h3>
+        <p>發資料、滿意度調查、學員追蹤。</p>
+        <div class="case"><b>案例</b>課後社群資料 + 滿意度問卷 + 客戶資料更新。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 客戶與業務 -->
+  <section>
+    <div class="label"><span class="ix">02</span>客戶與業務 · Client</div>
+    <div class="grid">
+      <div class="card">
+        <h3>客戶關係管理</h3>
+        <p>查詢、建檔、更新客戶與課程紀錄，追蹤潛在客戶。</p>
+        <div class="case scope"><b>範圍</b>製造業、外商、研究機構等客戶建檔追蹤。</div>
+      </div>
+      <div class="card">
+        <h3>新客戶建檔</h3>
+        <p>諮詢過就建檔（含 lead）。</p>
+        <div class="case"><b>案例</b>CRM 索引 + 企業培訓專案兩個資料夾同步建立。</div>
+      </div>
+      <div class="card">
+        <h3>寫 Email 與回覆</h3>
+        <p>邀約、感謝、確認信，重點放前三行。</p>
+        <div class="case"><b>案例</b>演講邀約回覆，誠實談能力邊界、提供替代方案。</div>
+      </div>
+      <div class="card">
+        <h3>政府表格填寫</h3>
+        <p>講師資料表、課程計畫書、各式公文。</p>
+        <div class="case scope"><b>範圍</b>.docx 表格自動帶入預設講師資料。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 內容行銷 -->
+  <section>
+    <div class="label"><span class="ix">03</span>內容行銷 · Content</div>
+    <div class="grid">
+      <div class="card">
+        <h3>寫文章</h3>
+        <p>用我的口吻寫部落格、電子報；逐字稿、影片轉文章。</p>
+        <div class="case"><b>案例</b>上課逐字稿 → 部落格文章。</div>
+      </div>
+      <div class="card">
+        <h3>社群貼文</h3>
+        <p>一稿多發、附來源、原創性審查。</p>
+        <div class="case scope"><b>範圍</b>FB／IG／Threads／LINE 多平台。</div>
+      </div>
+      <div class="card">
+        <h3>部落格發布</h3>
+        <p>排程發文、封面與內文配圖。</p>
+        <div class="case scope"><b>範圍</b>方格子等平台排程發布。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 影音製作 -->
+  <section>
+    <div class="label"><span class="ix">04</span>影音製作 · Video</div>
+    <div class="grid">
+      <div class="card">
+        <h3>長／短影片工廠</h3>
+        <p>素材 → 逐字稿 → 配音 → 字幕 → 影片 → 上架 → 社群。</p>
+        <div class="case"><b>案例</b>定時自動批次產出對話影片，先存私人草稿審查。</div>
+      </div>
+      <div class="card">
+        <h3>字幕與配音</h3>
+        <p>雙語硬字幕、文字轉語音。</p>
+        <div class="case scope"><b>範圍</b>中英字幕燒錄、多聲線 TTS。</div>
+      </div>
+      <div class="card">
+        <h3>逐字稿</h3>
+        <p>錄音、影片轉文字。</p>
+        <div class="case scope"><b>範圍</b>本地 whisper，支援多語言。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 簡報與視覺 -->
+  <section>
+    <div class="label"><span class="ix">05</span>簡報與視覺 · Design</div>
+    <div class="grid">
+      <div class="card">
+        <h3>品牌簡報</h3>
+        <p>CVI 品牌風格、預設白底，遵守排版鐵律。</p>
+        <div class="case scope"><b>範圍</b>提案、教學、自我介紹簡報。</div>
+      </div>
+      <div class="card">
+        <h3>提示詞工具網站</h3>
+        <p>給學員用的 prompt 產生器，分類模板一鍵複製。</p>
+        <div class="case scope"><b>範圍</b>客戶／學員專屬互動工具。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 行政與財務 -->
+  <section>
+    <div class="label"><span class="ix">06</span>行政與財務 · Admin</div>
+    <div class="grid">
+      <div class="card">
+        <h3>發票與報稅</h3>
+        <p>發票整理、開立、報稅文件。</p>
+        <div class="case scope"><b>範圍</b>公司發票抬頭、報稅資料。</div>
+      </div>
+      <div class="card">
+        <h3>合約審查</h3>
+        <p>條款風險檢查。</p>
+        <div class="case scope"><b>範圍</b>預設甲方／買方角度分析。</div>
+      </div>
+      <div class="card">
+        <h3>ERP 供應商建檔</h3>
+        <p>一次給齊公司識別、地址、聯絡、銀行、帳號。</p>
+        <div class="case scope"><b>範圍</b>5 項資料模板，企業／政府兩種格式。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 投資理財 -->
+  <section>
+    <div class="label"><span class="ix">07</span>投資理財 · Invest</div>
+    <div class="grid">
+      <div class="card">
+        <h3>投資組合分析</h3>
+        <p>組合總覽、個股與 ETF 分析。</p>
+        <div class="case scope"><b>範圍</b>持股檢視、總經數據。</div>
+      </div>
+      <div class="card">
+        <h3>量化回測</h3>
+        <p>策略設計與回測驗證。</p>
+        <div class="case scope"><b>範圍</b>進出場規則、績效統計。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 08 商務人脈 -->
+  <section>
+    <div class="label"><span class="ix">08</span>商務人脈 · BNI</div>
+    <div class="grid">
+      <div class="card">
+        <h3>引薦與一對一</h3>
+        <p>五大基本功、三層引薦、Givers Gain。</p>
+        <div class="case scope"><b>範圍</b>會員一對一、引薦話術。</div>
+      </div>
+      <div class="card">
+        <h3>Power Team 媒合</h3>
+        <p>會員資源整合、MSP。</p>
+        <div class="case scope"><b>範圍</b>分會經營、會員媒合。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 09 開發與自動化 -->
+  <section>
+    <div class="label"><span class="ix">09</span>開發與自動化 · Dev</div>
+    <div class="grid">
+      <div class="card">
+        <h3>流程自動化</h3>
+        <p>n8n workflow、Webhook 整合。</p>
+        <div class="case scope"><b>範圍</b>自動發布、批次任務。</div>
+      </div>
+      <div class="card">
+        <h3>網站部署</h3>
+        <p>前端改版與上線。</p>
+        <div class="case scope"><b>範圍</b>官網以 Vercel 部署上線。</div>
+      </div>
+      <div class="card">
+        <h3>系統維護</h3>
+        <p>Claude 設定備份、規則清理。</p>
+        <div class="case scope"><b>範圍</b>每次對話背景健檢、定期瘦身。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10 個人生活 -->
+  <section>
+    <div class="label"><span class="ix">10</span>個人生活 · Personal</div>
+    <div class="grid">
+      <div class="card">
+        <h3>旅行規劃</h3>
+        <p>行程安排與打包提醒。</p>
+        <div class="case"><b>案例</b>出國行程，出發前自動跳出國藥品清單提醒。</div>
+      </div>
+      <div class="card">
+        <h3>健身教練</h3>
+        <p>訓練計畫、飲食控制建議。</p>
+        <div class="case scope"><b>範圍</b>增肌減脂、有氧重訓安排。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 協作默契 -->
+  <section>
+    <div class="label">協作默契 · How We Work</div>
+    <div class="habits">
+      <div class="row"><span class="k">1</span><span class="v">改 <b>3 個以上檔案</b>，先講「理解 → 計畫 → 動哪些檔」再動工。</span></div>
+      <div class="row"><span class="k">2</span><span class="v">做視覺（簡報／網頁／Email）<b>先套 CVI 品牌系統</b>。</span></div>
+      <div class="row"><span class="k">3</span><span class="v">給人看的交付物用 <b>HTML</b>，不用 Markdown。</span></div>
+      <div class="row"><span class="k">4</span><span class="v">重要產出<b>先派多位專家視角自審</b>再交付。</span></div>
+      <div class="row"><span class="k">5</span><span class="v">不確定就<b>查文件或原始碼</b>，不憑記憶猜。</span></div>
+    </div>
+  </section>
+
+  <footer>
+    <span>AI峰哥 · Autolab</span>
+    <span class="sep">|</span>
+    <a href="https://www.autolab.cloud">autolab.cloud</a>
+    <span class="sep">|</span>
+    <a href="mailto:ai@autolab.cloud">ai@autolab.cloud</a>
+    <span class="sep">|</span>
+    <span>會用、懂用、好用、每天用</span>
+  </footer>
+
+</div>
+</body>
+</html>

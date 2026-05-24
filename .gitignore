@@ -1,0 +1,6 @@
+.DS_Store
+*.log
+.vscode/
+
+# 本機專案說明，不公開
+CLAUDE.md
